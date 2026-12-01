@@ -2,12 +2,12 @@
 
 # MyLauncher
 
-RPG 모드 서버용 마인크래프트 런처 · Minecraft 1.20.1 · Forge
+마인크래프트 여러 버전 · 모드 로더(Forge·NeoForge·Fabric·Quilt) · 모드팩을 쓰는 런처 · RPG 모드 서버도 지원
 
 <br>
 
-<a href="https://github.com/kindeo8989/mylauncher-releases/releases/latest/download/MyLauncher-Web-Tauri-Setup.exe">
-  <img src="https://img.shields.io/badge/%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C-Windows%20%EC%84%A4%EC%B9%98%20%ED%8C%8C%EC%9D%BC-e3b258?style=for-the-badge&logo=windows&logoColor=white" alt="다운로드 - Windows 설치 파일" height="56">
+<a href="https://github.com/kindeo8989/mylauncher-releases/releases/latest/download/MyLauncher-Setup.exe">
+  <img src="https://img.shields.io/badge/%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C-Windows%20%EC%84%A4%EC%B9%98%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8-e3b258?style=for-the-badge&logo=windows&logoColor=white" alt="다운로드 - Windows 설치 프로그램" height="56">
 </a>
 
 <br><br>
@@ -16,7 +16,7 @@ RPG 모드 서버용 마인크래프트 런처 · Minecraft 1.20.1 · Forge
   <img src="https://img.shields.io/github/v/release/kindeo8989/mylauncher-releases?label=%EC%B5%9C%EC%8B%A0%20%EB%B2%84%EC%A0%84&style=flat-square" alt="최신 버전">
 </a>
 
-버튼이 안 보이면 → **[MyLauncher-Web-Tauri-Setup.exe 받기](https://github.com/kindeo8989/mylauncher-releases/releases/latest/download/MyLauncher-Web-Tauri-Setup.exe)**
+버튼이 안 보이면 → **[MyLauncher-Setup.exe 받기](https://github.com/kindeo8989/mylauncher-releases/releases/latest/download/MyLauncher-Setup.exe)**
 
 </div>
 
@@ -24,9 +24,12 @@ RPG 모드 서버용 마인크래프트 런처 · Minecraft 1.20.1 · Forge
 
 ## 설치
 
-1. 위 버튼을 눌러 `MyLauncher-Web-Tauri-Setup.exe`를 받아 실행해요.
-2. Windows 파란 경고 창이 뜨면 **추가 정보 → 실행**을 눌러요. (설치 파일에 Windows 코드 서명이 아직 없어서 나오는 경고예요. 파일이 진짜인지는 런처가 자체 서명으로 따로 확인해요.)
-3. 설치가 끝나면 런처가 켜져요. 마이크로소프트 계정으로 로그인하고 **플레이**를 누르면 게임과 모드를 알아서 받아요.
+1. 위 버튼을 눌러 `MyLauncher-Setup.exe`를 받아 실행해요.
+2. Windows 파란 경고 창이 뜨면 **추가 정보 → 실행**을 눌러요. (설치 파일에 Windows 코드 서명이 아직 없어서 나오는 경고예요. 설치 프로그램이 받은 런처 파일은 자체 서명으로 따로 확인해요.)
+3. 설치 화면에서 **다음**을 누르고, 설치 폴더와 바탕화면 바로가기를 정한 뒤 **설치**를 눌러요. 설치 프로그램이 최신 버전을 받아서 설치하니 인터넷이 연결돼 있어야 해요.
+4. 끝나면 **MyLauncher 실행**을 눌러요. 마이크로소프트 계정으로 로그인하고 **플레이**를 누르면 게임과 모드를 알아서 받아요.
+
+이미 설치돼 있으면 설치 프로그램이 알려 주고, **다시 설치**하거나 바로 **실행**할 수 있어요. 게임 폴더와 설정, 로그인은 그대로예요.
 
 옛 Electron판(MyLauncher-Web)을 쓰고 있다면 새 설치 파일을 실행하면 옛 버전을 알아서 정리하고 옮겨 와요. 게임 폴더와 설정, 로그인은 그대로예요.
 
@@ -36,11 +39,12 @@ RPG 모드 서버용 마인크래프트 런처 · Minecraft 1.20.1 · Forge
 
 ## 릴리스 페이지의 파일들
 
-[릴리스 페이지](https://github.com/kindeo8989/mylauncher-releases/releases)에는 파일이 여러 개 있어요. **받을 것은 `MyLauncher-Web-Tauri-Setup.exe` 하나뿐**이에요.
+[릴리스 페이지](https://github.com/kindeo8989/mylauncher-releases/releases)에는 파일이 여러 개 있어요. **처음 설치할 때 받을 것은 `MyLauncher-Setup.exe` 하나뿐**이에요.
 
 | 파일 | 하는 일 |
 |---|---|
-| `MyLauncher-Web-Tauri-Setup.exe` | 설치 파일 (이것만 받으면 돼요) |
+| `MyLauncher-Setup.exe` | 처음 설치하는 설치 프로그램 (이것만 받으면 돼요) |
+| `MyLauncher-Web-Tauri-Setup.exe` | 런처의 자동 업데이트가 쓰는 설치 파일이에요. 직접 받아 실행해도 설치돼요 |
 | `MyLauncher-Web-Tauri-Setup.exe.sig` | 설치 파일이 진짜인지 런처가 확인할 때 써요 |
 | `MyLauncher-Web-Setup.exe`, `.sig`, `latest.yml` | 옛 Electron판 런처 사용자를 새 런처로 옮길 때만 써요. 같은 설치 파일이에요 |
 | `changelog.json` | 런처의 패치노트 화면에 보여 줄 내용이에요 |
