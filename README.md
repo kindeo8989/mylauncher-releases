@@ -6,7 +6,7 @@
 
 <br>
 
-<a href="https://github.com/kindeo8989/mylauncher-releases/releases/latest/download/MyLauncher-Setup.exe">
+<a href="https://github.com/kindeo8989/mylauncher-releases/releases/download/installer/MyLauncher-Setup.exe">
   <img src="https://img.shields.io/badge/%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C-Windows%20%EC%84%A4%EC%B9%98%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8-e3b258?style=for-the-badge&logo=windows&logoColor=white" alt="다운로드 - Windows 설치 프로그램" height="56">
 </a>
 
@@ -16,7 +16,7 @@
   <img src="https://img.shields.io/github/v/release/kindeo8989/mylauncher-releases?label=%EC%B5%9C%EC%8B%A0%20%EB%B2%84%EC%A0%84&style=flat-square" alt="최신 버전">
 </a>
 
-버튼이 안 보이면 → **[MyLauncher-Setup.exe 받기](https://github.com/kindeo8989/mylauncher-releases/releases/latest/download/MyLauncher-Setup.exe)**
+버튼이 안 보이면 → **[MyLauncher-Setup.exe 받기](https://github.com/kindeo8989/mylauncher-releases/releases/download/installer/MyLauncher-Setup.exe)**
 
 </div>
 
@@ -43,7 +43,7 @@
 
 | 파일 | 하는 일 |
 |---|---|
-| `MyLauncher-Setup.exe` | 처음 설치하는 설치 프로그램 (이것만 받으면 돼요) |
+| `MyLauncher-Setup.exe` | 처음 설치하는 설치 프로그램이에요. `installer`라는 이름의 릴리스에 있고, 이것만 받으면 돼요 |
 | `MyLauncher-Web-Tauri-Setup.exe` | 런처의 자동 업데이트가 쓰는 설치 파일이에요. 직접 받아 실행해도 설치돼요 |
 | `MyLauncher-Web-Tauri-Setup.exe.sig` | 설치 파일이 진짜인지 런처가 확인할 때 써요 |
 | `MyLauncher-Web-Setup.exe`, `.sig`, `latest.yml` | 옛 Electron판 런처 사용자를 새 런처로 옮길 때만 써요. 같은 설치 파일이에요 |
